@@ -1,0 +1,4 @@
+fastapi==0.111.0          # API framework
+uvicorn[standard]==0.30.1 # Server for running FastAPI
+pydantic==2.8.2           # For input validation
+python-dotenv==1.0.1      # (Optional) For environment variables
